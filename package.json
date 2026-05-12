@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "dev": "node server.mjs",
+    "check": "node --check src/app.js && node --check src/data/techniques.js && node --check src/data/principles.js && node --check src/data/guidance.js && node --check src/data/diagrams.js && node --check src/storage.js && node --check server.mjs"
+  },
+  "private": true,
+  "name": "exploratory-writing-trainer",
+  "version": "0.1.0",
+  "type": "module"
+}
